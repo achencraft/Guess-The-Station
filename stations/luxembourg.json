@@ -1,0 +1,282 @@
+[
+ {
+  "StopPointRef": "FINDE",
+  "StopName": "Findel - Luxembourg Airport",
+  "Etape": "E",
+  "Latitude": 49.6353664,
+  "Longitude": 6.2173792,
+  "Lines": [
+   "6",
+   "16",
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "HEIEN",
+  "StopName": "Héienhaff P+R",
+  "Etape": "E",
+  "Latitude": 49.6416991,
+  "Longitude": 6.2181825,
+  "Lines": [
+   "6",
+   "16",
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "LUXEX",
+  "StopName": "Luxexpo",
+  "Etape": "A",
+  "Latitude": 49.6353131,
+  "Longitude": 6.1757849,
+  "Lines": [
+   "6",
+   "7",
+   "21",
+   "25"
+  ]
+ },
+ {
+  "StopPointRef": "ALWEI",
+  "StopName": "Alphonse Weicker",
+  "Etape": "A",
+  "Latitude": 49.6320948,
+  "Longitude": 6.1706621,
+  "Lines": [
+   "12",
+   "16",
+   "21"
+  ]
+ },
+ {
+  "StopPointRef": "BINAT",
+  "StopName": "Nationalbibliothéik / Bibliothèque nationale",
+  "Etape": "A",
+  "Latitude": 49.6291151,
+  "Longitude": 6.165779,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "UNIVE",
+  "StopName": "Universitéit",
+  "Etape": "A",
+  "Latitude": 49.6258566,
+  "Longitude": 6.1604541,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "COQUE",
+  "StopName": "Coque",
+  "Etape": "A",
+  "Latitude": 49.6226782,
+  "Longitude": 6.1539647,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "PAEUR",
+  "StopName": "Europaparlament / Parlement européen",
+  "Etape": "A",
+  "Latitude": 49.6207204,
+  "Longitude": 6.1479295,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "PHMUD",
+  "StopName": "Philharmonie - MUDAM",
+  "Etape": "A",
+  "Latitude": 49.6194693,
+  "Longitude": 6.1416974,
+  "Lines": [
+   "6",
+   "12",
+   "16",
+   "18",
+   "21",
+   "32"
+  ]
+ },
+ {
+  "StopPointRef": "ROBRE",
+  "StopName": "Rout Bréck - Pafendall",
+  "Etape": "A",
+  "Latitude": 49.6186899,
+  "Longitude": 6.1363977,
+  "Lines": [
+   "6",
+   "12",
+   "16",
+   "18",
+   "21",
+   "32"
+  ]
+ },
+ {
+  "StopPointRef": "THEAT",
+  "StopName": "Theater",
+  "Etape": "A",
+  "Latitude": 49.6177972,
+  "Longitude": 6.1252855,
+  "Lines": [
+   "2-4",
+   "19",
+   "33"
+  ]
+ },
+ {
+  "StopPointRef": "FAIEN",
+  "StopName": "Faïencerie",
+  "Etape": "A",
+  "Latitude": 49.615899,
+  "Longitude": 6.1210092,
+  "Lines": [
+   "8",
+   "30"
+  ]
+ },
+ {
+  "StopPointRef": "ETOIL",
+  "StopName": "Stäreplaz / Étoile",
+  "Etape": "A",
+  "Latitude": 49.6135279,
+  "Longitude": 6.1196757,
+  "Lines": [
+   "8",
+   "11",
+   "12",
+   "16",
+   "21",
+   "22"
+  ]
+ },
+ {
+  "StopPointRef": "HAMIL",
+  "StopName": "Hamilius",
+  "Etape": "B",
+  "Latitude": 49.6109393,
+  "Longitude": 6.1261784,
+  "Lines": [
+   "2-4",
+   "6",
+   "8-12",
+   "14-16",
+   "18",
+   "19",
+   "21",
+   "22",
+   "33"
+  ]
+ },
+ {
+  "StopPointRef": "PLMET",
+  "StopName": "Place de Metz",
+  "Etape": "B",
+  "Latitude": 49.6067346,
+  "Longitude": 6.1284548,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "PLPAR",
+  "StopName": "Paräisser Plaz / Place de Paris",
+  "Etape": "B",
+  "Latitude": 49.6039455,
+  "Longitude": 6.1308002,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "GACEN",
+  "StopName": "Gare Centrale",
+  "Etape": "B",
+  "Latitude": 49.5997179,
+  "Longitude": 6.1333447,
+  "Lines": [
+   "4",
+   "7",
+   "10",
+   "13",
+   "14",
+   "18-20",
+   "22",
+   "23",
+   "27",
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "LESTE",
+  "StopName": "Leschte Steiwer / Dernier Sol",
+  "Etape": "C",
+  "Latitude": 49.5941058,
+  "Longitude": 6.1364522,
+  "Lines": [
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "LYBOU",
+  "StopName": "Lycée Bouneweg",
+  "Etape": "C",
+  "Latitude": 49.5904149,
+  "Longitude": 6.138537,
+  "Lines": [
+   "2",
+   "3",
+   "5",
+   "23",
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "SCILL",
+  "StopName": "Scillas",
+  "Etape": "D",
+  "Latitude": 49.5830079,
+  "Longitude": 6.1364876,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "HOWGA",
+  "StopName": "Gare Howald",
+  "Etape": "D",
+  "Latitude": 49.5813087,
+  "Longitude": 6.1320924,
+  "Lines": [
+   "5",
+   "24",
+   "29"
+  ]
+ },
+ {
+  "StopPointRef": "LYVAU",
+  "StopName": "Lycée Vauban",
+  "Etape": "D",
+  "Latitude": 49.5838546,
+  "Longitude": 6.1251435,
+  "Lines": []
+ },
+ {
+  "StopPointRef": "WAASS",
+  "StopName": "Waassertuerm",
+  "Etape": "D",
+  "Latitude": 49.5792315,
+  "Longitude": 6.1204757,
+  "Lines": [
+   "5",
+   "20",
+   "24",
+   "27"
+  ]
+ },
+ {
+  "StopPointRef": "STADI",
+  "StopName": "Stadion",
+  "Etape": "D",
+  "Latitude": 49.5766001,
+  "Longitude": 6.1106737,
+  "Lines": [
+   "5",
+   "18",
+   "20",
+   "27"
+  ]
+ }
+]

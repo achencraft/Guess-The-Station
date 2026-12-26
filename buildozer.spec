@@ -22,13 +22,13 @@ source.include_exts = py,png,jpg,kv,atlas,csv,gif,ogg,json
 #source.exclude_exts = spec
 
 # (list) List of directory to exclude (let empty to not exclude anything)
-#source.exclude_dirs = tests, bin
+source.exclude_dirs = bin, data, outils, Luxtram_audio, sons_originaux
 
 # (list) List of exclusions using pattern matching
-source.exclude_patterns = data/guess.json
+#source.exclude_patterns = license,images/*/*.jpg
 
 # (str) Application versioning (method 1)
-version = 0.2
+version = 0.3
 
 # (str) Application versioning (method 2)
 # version.regex = __version__ = ['"](.*)['"]
@@ -37,7 +37,7 @@ version = 0.2
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
 # kivymd must stay on 0.104.2: newer versions removed widgets or properties used by this app
-requirements = python3,kivy,kivymd==0.104.2,plyer==2.1.0,pillow,android,oscpy==0.6.0,pyjnius,requests,urllib3,chardet,certifi,idna,filetype,kivy-garden.mapview==1.0.6
+requirements = python3,kivy,kivymd==0.104.2,plyer==2.1.0,pillow,android,pyjnius,requests,urllib3,chardet,certifi,idna,filetype,kivy-garden.mapview==1.0.6
 
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes
@@ -59,8 +59,6 @@ orientation = portrait
 
 # (list) List of service to declare
 #services = NAME:ENTRYPOINT_TO_PY,NAME2:ENTRYPOINT2_TO_PY
-# Since Android 14, a foreground service must declare its type
-services = Update:service/update.py:foreground:foregroundServiceType=dataSync
 
 #
 # OSX Specific
@@ -90,7 +88,7 @@ fullscreen = 0
 #android.presplash_color = #FFFFFF
 
 # (list) Permissions
-android.permissions = INTERNET,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC
+android.permissions = INTERNET
 
 # (int) Target Android API, should be as high as possible.
 android.api = 36

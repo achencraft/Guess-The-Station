@@ -1,6 +1,5 @@
 from kivy.uix.screenmanager import Screen
 
-import json, os
 
 from kivymd.uix.label import MDLabel
 from kivymd.uix.floatlayout import MDFloatLayout
@@ -8,6 +7,9 @@ from kivymd.uix.boxlayout import MDBoxLayout
 from kivymd.uix.button import MDRoundFlatButton 
 
 
+
+
+import villes
 
 
 class RevealScreen(Screen):
@@ -24,7 +26,7 @@ class RevealScreen(Screen):
     def create_page(self):
 
         self.page = MDFloatLayout(width="50")
-        titre = MDLabel(text='Guess the station !',halign='center',font_style='H3',pos_hint={"center_x": .5, "center_y": 0.9})
+        self.titre = MDLabel(text=villes.reglages()['titre'],halign='center',font_style='H3',pos_hint={"center_x": .5, "center_y": 0.9})
         self.desc = MDLabel(text="",halign='center',pos_hint={"center_x": .5, "center_y": 0.70},font_style='H3')
 
         self.responce = MDLabel(text="",halign='center',pos_hint={"center_x": .5, "center_y": 0.55},font_style='H4')
@@ -41,7 +43,7 @@ class RevealScreen(Screen):
 
 
       
-        self.page.add_widget(titre)
+        self.page.add_widget(self.titre)
         self.page.add_widget(self.desc)
         self.page.add_widget(self.responce)
         score.add_widget(self.point)
@@ -54,19 +56,22 @@ class RevealScreen(Screen):
         self.data['score_maxi_round'] = 100
         self.data['tour'] = self.data['tour'] + 1
         self.data['indice_round'] = 0
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
         
         if self.tour == 5:
             self.manager.current = "recapitulatif"  
         else:
             self.manager.current = "sound"
 
+    def on_pre_enter(self):
+        self.titre.text = villes.reglages()['titre']
+
     def on_enter(self):
 
-        self.data = json.loads(open('data/guess.json','r').read())
+        self.data = villes.charger()
         self.multi.text = ""
         
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
 
         self.tour = self.data['tour']
         station = self.data['selection'][self.tour-1]
@@ -82,13 +87,11 @@ class RevealScreen(Screen):
         self.data['selection'][self.tour-1]['Points'] = self.data['score_maxi_round']
 
 
-        self.soundname = station['StopPointRef']+".ogg"        
-        if not os.path.exists("include/music/"+self.soundname):
-            self.point.text = self.point.text
+        if villes.reglages()['bonus_sans_son'] and not villes.sons(station):
             self.multi.text = "Points x2"
             self.data['selection'][self.tour-1]['Points'] = self.data['score_maxi_round'] * 2
             self.data['score_maxi_round'] = self.data['score_maxi_round'] * 2
-            open('data/guess.json','w').write(json.dumps(self.data))
+            villes.sauver(self.data)
 
 
         self.data['score_game'] = self.data['score_game'] + self.data['score_maxi_round']

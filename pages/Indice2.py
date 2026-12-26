@@ -1,7 +1,6 @@
 
 from kivy.uix.screenmanager import Screen
 
-import json, random
 
 from kivymd.uix.label import MDLabel
 from kivymd.uix.floatlayout import MDFloatLayout
@@ -10,6 +9,9 @@ from kivymd.uix.dropdownitem import MDDropDownItem
 from kivymd.uix.menu import MDDropdownMenu
 
 
+
+
+import villes
 
 
 class Indice2Screen(Screen):
@@ -29,7 +31,7 @@ class Indice2Screen(Screen):
     def create_page(self):
 
         self.page = MDFloatLayout(width="50")
-        titre = MDLabel(text='Guess the station !',halign='center',font_style='H4',pos_hint={"center_x": .5, "center_y": 0.9})
+        self.titre = MDLabel(text=villes.reglages()['titre'],halign='center',font_style='H4',pos_hint={"center_x": .5, "center_y": 0.9})
         self.tour = MDLabel(text='',halign='center',font_style='H5',pos_hint={"center_x": .5, "center_y": 0.8})
         self.desc = MDLabel(text="",halign='center',pos_hint={"center_x": .5, "center_y": 0.65})
 
@@ -41,52 +43,54 @@ class Indice2Screen(Screen):
 
 
 
-        self.page.add_widget(titre)
+        self.page.add_widget(self.titre)
         self.page.add_widget(self.tour)
         self.page.add_widget(self.desc)
         self.page.add_widget(self.ville)
         self.page.add_widget(indice)
 
     def next_indice_callback(self,instance):
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
         self.manager.current = "indice3"
 
     def validation_callback(self,instance):
         saisie = self.answer.current_item
         tour = self.data['tour']
-        self.data = json.loads(open('data/guess.json','r').read())
+        self.data = villes.charger()
         if saisie == "Sélectionnez une réponse":
             self.desc.text = "Veuillez sélectionner une réponse"
             return
         if saisie == self.data['selection'][tour-1]['StopName']:
-            open('data/guess.json','w').write(json.dumps(self.data))
+            villes.sauver(self.data)
             self.manager.current = "revelation"
         else:
             self.data['score_maxi_round'] = self.data['score_maxi_round'] - 5
-            open('data/guess.json','w').write(json.dumps(self.data))
+            villes.sauver(self.data)
             self.desc.text = "Mauvaise réponse !\nRetente ta chance ou débloque un indice"
 
             if(self.data['score_maxi_round'] <= 0):
-                open('data/guess.json','w').write(json.dumps(self.data))
+                villes.sauver(self.data)
                 self.manager.current = "revelation"
 
 
+    def on_pre_enter(self):
+        self.titre.text = villes.reglages()['titre']
+
     def on_enter(self):
 
-        self.desc.text = "Commune de la station"
+        self.desc.text = villes.reglages()['indice2']
 
-        self.data = json.loads(open('data/guess.json','r').read())
-        self.stops = json.loads(open('data/cts_stops.json','r').read())
+        self.data = villes.charger()
 
         if(self.data['indice_round'] < 2):
             self.data['score_maxi_round'] = self.data['score_maxi_round'] - 15
             self.data['indice_round'] = 2
-            open('data/guess.json','w').write(json.dumps(self.data))
+            villes.sauver(self.data)
 
 
         tour = self.data['tour']
         self.tour.text = "Tour "+str(tour)+"/5"
-        ville = self.data['selection'][tour-1]['Ville']
+        ville = self.data['selection'][tour-1][villes.reglages()['indice2_champ']]
 
         self.ville.text = ""
         self.ville.text = self.ville.text+ville

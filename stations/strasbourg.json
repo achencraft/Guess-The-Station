@@ -1,0 +1,1072 @@
+[
+ {
+  "StopPointRef": "COLON",
+  "StopName": "Colonne",
+  "Longitude": 7.733591795,
+  "Latitude": 48.5379478287,
+  "LogicalStopCode": "128",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "DANTE",
+  "StopName": "Dante",
+  "Longitude": 7.7030467987,
+  "Latitude": 48.5914104346,
+  "LogicalStopCode": "143",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "DRHOM",
+  "StopName": "Droits de l'Homme",
+  "Longitude": 7.7740716934,
+  "Latitude": 48.5962215058,
+  "LogicalStopCode": "156",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "DUALS",
+  "StopName": "Ducs d'Alsace",
+  "Longitude": 7.715446651,
+  "Latitude": 48.5902031599,
+  "LogicalStopCode": "157",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ELMER",
+  "StopName": "Elmerforst",
+  "Longitude": 7.7116982639,
+  "Latitude": 48.5631778533,
+  "LogicalStopCode": "174",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ELSAU",
+  "StopName": "Elsau",
+  "Longitude": 7.7264048159,
+  "Latitude": 48.5677750738,
+  "LogicalStopCode": "175",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "EMMAT",
+  "StopName": "Emile Mathis",
+  "Longitude": 7.744140923,
+  "Latitude": 48.5530553954,
+  "LogicalStopCode": "176",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ESPLA",
+  "StopName": "Esplanade",
+  "Longitude": 7.769395262,
+  "Latitude": 48.5782335247,
+  "LogicalStopCode": "185",
+  "Lines": [
+   "C",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ETOIL",
+  "StopName": "Etoile Bourse",
+  "Longitude": 7.7534817159,
+  "Latitude": 48.5746239798,
+  "LogicalStopCode": "186",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ETPOL",
+  "StopName": "Etoile Polygone",
+  "Longitude": 7.7552559972,
+  "Latitude": 48.57162559,
+  "LogicalStopCode": "189",
+  "Lines": [
+   "D",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "FANAG",
+  "StopName": "Faubourg National",
+  "Longitude": 7.7368627489,
+  "Latitude": 48.5824230421,
+  "LogicalStopCode": "193",
+  "Lines": [
+   "B",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "FASAV",
+  "StopName": "Faubourg de Saverne",
+  "Longitude": 7.7398708463,
+  "Latitude": 48.5861801813,
+  "LogicalStopCode": "197",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "FUGLA",
+  "StopName": "Futura Glacière",
+  "Longitude": 7.7595515549,
+  "Latitude": 48.6051417081,
+  "LogicalStopCode": "228",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Schiltigheim"
+ },
+ {
+  "StopPointRef": "GACEN",
+  "StopName": "Gare Centrale",
+  "Longitude": 7.7355161681,
+  "Latitude": 48.5851584132,
+  "LogicalStopCode": "230",
+  "Lines": [
+   "A",
+   "D",
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "GALLI",
+  "StopName": "Gallia",
+  "Longitude": 7.7585309744,
+  "Latitude": 48.5842949929,
+  "LogicalStopCode": "233",
+  "Lines": [
+   "C",
+   "E",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "GEGAU",
+  "StopName": "Général de Gaulle",
+  "Longitude": 7.7637854218,
+  "Latitude": 48.6216228202,
+  "LogicalStopCode": "238",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Hœnheim"
+ },
+ {
+  "StopPointRef": "ALWIN",
+  "StopName": "Alt Winmärik-Vieux Marché aux Vins",
+  "Longitude": 7.7403241396,
+  "Latitude": 48.5834495185,
+  "LogicalStopCode": "24",
+  "Lines": [
+   "B",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "HOFER",
+  "StopName": "Homme de Fer",
+  "Longitude": 7.7446076274,
+  "Latitude": 48.5839729513,
+  "LogicalStopCode": "275",
+  "Lines": [
+   "A",
+   "D",
+   "B",
+   "C",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "HOGAR",
+  "StopName": "Hoenheim Gare",
+  "Longitude": 7.7586297568,
+  "Latitude": 48.6279878411,
+  "LogicalStopCode": "276",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Hœnheim"
+ },
+ {
+  "StopPointRef": "HOHAU",
+  "StopName": "Hôpital de Hautepierre",
+  "Longitude": 7.7070969343,
+  "Latitude": 48.5915310718,
+  "LogicalStopCode": "277",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "HOHWA",
+  "StopName": "Hohwart",
+  "Longitude": 7.7415204048,
+  "Latitude": 48.5492034653,
+  "LogicalStopCode": "280",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ILLIX",
+  "StopName": "Illkirch Lixenbuhl",
+  "Longitude": 7.724788785,
+  "Latitude": 48.5298088627,
+  "LogicalStopCode": "290",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "JAURE",
+  "StopName": "Jean Jaures",
+  "Longitude": 7.7722129226,
+  "Latitude": 48.5672079876,
+  "LogicalStopCode": "298",
+  "Lines": [
+   "C",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ANSYN",
+  "StopName": "Ancienne Synagogue / Les Halles",
+  "Longitude": 7.7423773706,
+  "Latitude": 48.5853285284,
+  "LogicalStopCode": "30",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "KEBAH",
+  "StopName": "Kehl Bahnhof",
+  "Longitude": 7.8069099784,
+  "Latitude": 48.5757650781,
+  "LogicalStopCode": "313",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Kehl"
+ },
+ {
+  "StopPointRef": "KIBIT",
+  "StopName": "Kibitzenau",
+  "Longitude": 7.7671891451,
+  "Latitude": 48.5550944294,
+  "LogicalStopCode": "316",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "KRIMM",
+  "StopName": "Krimmeri",
+  "Longitude": 7.7526327968,
+  "Latitude": 48.5629959084,
+  "LogicalStopCode": "319",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LAGRR",
+  "StopName": "Langstross/Grand Rue",
+  "Longitude": 7.746296078,
+  "Latitude": 48.5813495224,
+  "LogicalStopCode": "322",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LAITE",
+  "StopName": "Laiterie",
+  "Longitude": 7.7316083014,
+  "Latitude": 48.575989568,
+  "LogicalStopCode": "323",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LANDS",
+  "StopName": "Landsberg",
+  "Longitude": 7.7640911937,
+  "Latitude": 48.5693405184,
+  "LogicalStopCode": "329",
+  "Lines": [
+   "C",
+   "D",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ARBRI",
+  "StopName": "Aristide Briand",
+  "Longitude": 7.7768611908,
+  "Latitude": 48.568531179,
+  "LogicalStopCode": "32",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LECLE",
+  "StopName": "Leclerc",
+  "Longitude": 7.7344340086,
+  "Latitude": 48.5343434006,
+  "LogicalStopCode": "335",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "LEMAR",
+  "StopName": "Le Marais",
+  "Longitude": 7.7658694983,
+  "Latitude": 48.6099878269,
+  "LogicalStopCode": "338",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Schiltigheim"
+ },
+ {
+  "StopPointRef": "LERIE",
+  "StopName": "Le Ried",
+  "Longitude": 7.7676276863,
+  "Latitude": 48.6214597023,
+  "LogicalStopCode": "340",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Hœnheim"
+ },
+ {
+  "StopPointRef": "LITIE",
+  "StopName": "Lingolsheim Tiergaertel",
+  "Longitude": 7.6894238591,
+  "Latitude": 48.5537895281,
+  "LogicalStopCode": "348",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Lingolsheim"
+ },
+ {
+  "StopPointRef": "LYCOU",
+  "StopName": "Lycée Couffignal",
+  "Longitude": 7.7490788698,
+  "Latitude": 48.5587532996,
+  "LogicalStopCode": "366",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LYJMO",
+  "StopName": "Lycée Jean Monnet",
+  "Longitude": 7.7693925798,
+  "Latitude": 48.5644088489,
+  "LogicalStopCode": "367",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LYKLE",
+  "StopName": "Lycée Kléber",
+  "Longitude": 7.7578040957,
+  "Latitude": 48.5941876778,
+  "LogicalStopCode": "368",
+  "Lines": [
+   "B",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LYMAB",
+  "StopName": "Lycée Marc Bloch",
+  "Longitude": 7.7680085599,
+  "Latitude": 48.6166155712,
+  "LogicalStopCode": "369",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Bischheim"
+ },
+ {
+  "StopPointRef": "MAARM",
+  "StopName": "Musée d'Art Moderne",
+  "Longitude": 7.7341483533,
+  "Latitude": 48.5779859757,
+  "LogicalStopCode": "375",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "BAGGE",
+  "StopName": "Baggersee",
+  "Longitude": 7.7378491312,
+  "Latitude": 48.5449250734,
+  "LogicalStopCode": "38",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "MOVER",
+  "StopName": "Montagne Verte",
+  "Longitude": 7.7273851633,
+  "Latitude": 48.5744678088,
+  "LogicalStopCode": "410",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "MSCHO",
+  "StopName": "Martin Schongauer",
+  "Longitude": 7.7201727033,
+  "Latitude": 48.5662583923,
+  "LogicalStopCode": "412",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "GRAVI",
+  "StopName": "Gravière",
+  "Longitude": 7.7642387152,
+  "Latitude": 48.5613051205,
+  "LogicalStopCode": "420",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "OBSER",
+  "StopName": "Observatoire",
+  "Longitude": 7.7691149712,
+  "Latitude": 48.5813025,
+  "LogicalStopCode": "438",
+  "Lines": [
+   "C",
+   "E",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "OSHVI",
+  "StopName": "Ostwald Hotel de Ville",
+  "Longitude": 7.7104148269,
+  "Latitude": 48.5509647899,
+  "LogicalStopCode": "448",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Ostwald"
+ },
+ {
+  "StopPointRef": "PACON",
+  "StopName": "Parc du Contades",
+  "Longitude": 7.7560633421,
+  "Latitude": 48.5904080705,
+  "LogicalStopCode": "451",
+  "Lines": [
+   "B",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PAELU",
+  "StopName": "Paul Eluard",
+  "Longitude": 7.697824,
+  "Latitude": 48.590197,
+  "LogicalStopCode": "452",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PARLE",
+  "StopName": "Parlement Européen",
+  "Longitude": 7.7665507793,
+  "Latitude": 48.5992849543,
+  "LogicalStopCode": "464",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "POPHA",
+  "StopName": "Pont Phario",
+  "Longitude": 7.7672052383,
+  "Latitude": 48.6130575338,
+  "LogicalStopCode": "496",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Schiltigheim"
+ },
+ {
+  "StopPointRef": "PRRHI",
+  "StopName": "Port du Rhin",
+  "Longitude": 7.795144,
+  "Latitude": 48.572745,
+  "LogicalStopCode": "517",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PTHOP",
+  "StopName": "Porte de l'Hôpital",
+  "Longitude": 7.7502885461,
+  "Latitude": 48.5780374376,
+  "LogicalStopCode": "520",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "REPUB",
+  "StopName": "République",
+  "Longitude": 7.753700316,
+  "Latitude": 48.5864569654,
+  "LogicalStopCode": "527",
+  "Lines": [
+   "B",
+   "C",
+   "F",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "RIAAR",
+  "StopName": "Rives de l'Aar",
+  "Longitude": 7.754612267,
+  "Latitude": 48.600851197,
+  "LogicalStopCode": "530",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Schiltigheim"
+ },
+ {
+  "StopPointRef": "ROREU",
+  "StopName": "Neuhof Rodolphe Reuss",
+  "Longitude": 7.7669016894,
+  "Latitude": 48.5461079732,
+  "LogicalStopCode": "546",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ROTON",
+  "StopName": "Rotonde",
+  "Longitude": 7.7251911163,
+  "Latitude": 48.5918362116,
+  "LogicalStopCode": "550",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "SCHLU",
+  "StopName": "Schluthfeld",
+  "Longitude": 7.7516618371,
+  "Latitude": 48.5684876944,
+  "LogicalStopCode": "573",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "BOECK",
+  "StopName": "Boecklin",
+  "Longitude": 7.7780306339,
+  "Latitude": 48.5980654509,
+  "LogicalStopCode": "57",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "BORIE",
+  "StopName": "Bohrie",
+  "Longitude": 7.7032023668,
+  "Latitude": 48.5500006853,
+  "LogicalStopCode": "58",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Ostwald"
+ },
+ {
+  "StopPointRef": "STCHR",
+  "StopName": "Saint Christophe",
+  "Longitude": 7.7662932873,
+  "Latitude": 48.5510606667,
+  "LogicalStopCode": "596",
+  "Lines": [
+   "C"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "STFLO",
+  "StopName": "Saint Florent",
+  "Longitude": 7.7204141021,
+  "Latitude": 48.5916126791,
+  "LogicalStopCode": "597",
+  "Lines": [
+   "A",
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "UNIVE",
+  "StopName": "Université",
+  "Longitude": 7.7640643716,
+  "Latitude": 48.5826847645,
+  "LogicalStopCode": "638",
+  "Lines": [
+   "C",
+   "E",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "WACKE",
+  "StopName": "Wacken",
+  "Longitude": 7.7607223392,
+  "Latitude": 48.5986747628,
+  "LogicalStopCode": "657",
+  "Lines": [
+   "B",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "WICHU",
+  "StopName": "Winston Churchill",
+  "Longitude": 7.7666151524,
+  "Latitude": 48.573909671,
+  "LogicalStopCode": "664",
+  "Lines": [
+   "C",
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "WIHRE",
+  "StopName": "Wihrel",
+  "Longitude": 7.712828815,
+  "Latitude": 48.5547482344,
+  "LogicalStopCode": "665",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Ostwald"
+ },
+ {
+  "StopPointRef": "BROGL",
+  "StopName": "Broglie",
+  "Longitude": 7.7495133877,
+  "Latitude": 48.5848264013,
+  "LogicalStopCode": "67",
+  "Lines": [
+   "B",
+   "C",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ALOUT",
+  "StopName": "Lingolsheim Alouettes",
+  "Longitude": 7.6926612854,
+  "Latitude": 48.5512914804,
+  "LogicalStopCode": "681",
+  "Lines": [
+   "B"
+  ],
+  "Ville": "Lingolsheim"
+ },
+ {
+  "StopPointRef": "PLISL",
+  "StopName": "Place d'Islande",
+  "Longitude": 7.776344,
+  "Latitude": 48.580339,
+  "LogicalStopCode": "706",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PASPO",
+  "StopName": "Parc des sports",
+  "Longitude": 7.694039,
+  "Latitude": 48.598547,
+  "LogicalStopCode": "715",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "POTER",
+  "StopName": "Poteries",
+  "Longitude": 7.69215,
+  "Latitude": 48.583483,
+  "LogicalStopCode": "725",
+  "Lines": [
+   "D",
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "CERVA",
+  "StopName": "Cervantès",
+  "Longitude": 7.698508,
+  "Latitude": 48.593112,
+  "LogicalStopCode": "730",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "LEGAL",
+  "StopName": "Le Galet",
+  "Longitude": 7.69839,
+  "Latitude": 48.596208,
+  "LogicalStopCode": "731",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "MARUD",
+  "StopName": "Marcel Rudloff",
+  "Longitude": 7.69766,
+  "Latitude": 48.587447,
+  "LogicalStopCode": "732",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "COILL",
+  "StopName": "Cours de l'Illiade",
+  "Longitude": 7.710297,
+  "Latitude": 48.527797,
+  "LogicalStopCode": "742",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "PAMAL",
+  "StopName": "Parc Malraux",
+  "Longitude": 7.720381,
+  "Latitude": 48.526941,
+  "LogicalStopCode": "743",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "ILGRA",
+  "StopName": "Graffenstaden",
+  "Longitude": 7.707865,
+  "Latitude": 48.524521,
+  "LogicalStopCode": "745",
+  "Lines": [
+   "A"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "CITAD",
+  "StopName": "Citadelle",
+  "Longitude": 7.779855,
+  "Latitude": 48.571384,
+  "LogicalStopCode": "756",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "CAILL",
+  "StopName": "Campus d'Illkirch",
+  "Longitude": 7.7327790856,
+  "Latitude": 48.5293541432,
+  "LogicalStopCode": "75",
+  "Lines": [
+   "A",
+   "E"
+  ],
+  "Ville": "Illkirch-Graffenstaden"
+ },
+ {
+  "StopPointRef": "KERAT",
+  "StopName": "Kehl Rathaus",
+  "Longitude": 7.813902,
+  "Latitude": 48.572291,
+  "LogicalStopCode": "786",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Kehl"
+ },
+ {
+  "StopPointRef": "KEHOC",
+  "StopName": "Hochschule / Läger",
+  "Longitude": 7.816097,
+  "Latitude": 48.575481,
+  "LogicalStopCode": "787",
+  "Lines": [
+   "D"
+  ],
+  "Ville": "Kehl"
+ },
+ {
+  "StopPointRef": "ROESC",
+  "StopName": "Robertsau L'Escale",
+  "Longitude": 7.785344,
+  "Latitude": 48.609315,
+  "LogicalStopCode": "788",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "JARDI",
+  "StopName": "Jardiniers",
+  "Longitude": 7.78319,
+  "Latitude": 48.599512,
+  "LogicalStopCode": "790",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "MELAN",
+  "StopName": "Mélanie",
+  "Longitude": 7.784802,
+  "Latitude": 48.603431,
+  "LogicalStopCode": "791",
+  "Lines": [
+   "E"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PTBLA",
+  "StopName": "Porte Blanche",
+  "Longitude": 7.731153,
+  "Latitude": 48.579972,
+  "LogicalStopCode": "798",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "PAROM",
+  "StopName": "Parc des Romains",
+  "Longitude": 7.722648,
+  "Latitude": 48.580612,
+  "LogicalStopCode": "799",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "COMTE",
+  "StopName": "Comtes",
+  "Longitude": 7.716155,
+  "Latitude": 48.579627,
+  "LogicalStopCode": "800",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "GRUBE",
+  "StopName": "Gruber",
+  "Longitude": 7.7081284,
+  "Latitude": 48.5790868,
+  "LogicalStopCode": "252",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "HOHBE",
+  "StopName": "Hohberg",
+  "Longitude": 7.7041443,
+  "Latitude": 48.581931,
+  "LogicalStopCode": "278",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "OCTRO",
+  "StopName": "Octroi",
+  "Longitude": 7.6960938,
+  "Latitude": 48.5809195,
+  "LogicalStopCode": "441",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Strasbourg"
+ },
+ {
+  "StopPointRef": "ECKEL",
+  "StopName": "Eckelse",
+  "Longitude": 7.6862552,
+  "Latitude": 48.5851859,
+  "LogicalStopCode": "162",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Eckbolsheim"
+ },
+ {
+  "StopPointRef": "BOROM",
+  "StopName": "Bois Romain",
+  "Longitude": 7.6816343,
+  "Latitude": 48.5872557,
+  "LogicalStopCode": "101",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Eckbolsheim"
+ },
+ {
+  "StopPointRef": "ZENIT",
+  "StopName": "Parc d'activités d'Eckbolsheim Zénith",
+  "Longitude": 7.6776153,
+  "Latitude": 48.5890616,
+  "LogicalStopCode": "102",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Eckbolsheim"
+ },
+ {
+  "StopPointRef": "WOLFI",
+  "StopName": "Wolfisheim Henri Rendu",
+  "Longitude": 7.6727567,
+  "Latitude": 48.5912473,
+  "LogicalStopCode": "103",
+  "Lines": [
+   "F"
+  ],
+  "Ville": "Eckbolsheim"
+ }
+]

@@ -4,10 +4,10 @@ from kivy.utils import platform
 from kivymd.app import MDApp
 
 if platform == 'android':
-    from jnius import autoclass
     from android.permissions import request_permissions, Permission
 
 
+from pages.Choix import ChoixScreen
 from pages.End import EndScreen
 from pages.Home import HomeScreen
 from pages.Indice1 import Indice1Screen

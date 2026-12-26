@@ -1,10 +1,18 @@
 # Guess The Station
 
-Ce code développé en Python Kivy est une application pour Androïd proposant un blind test des annonces sonores des trams de Strasbourg  
+Ce code développé en Python Kivy est une application pour Androïd proposant un blind test des annonces sonores des trams de Strasbourg et de Luxembourg  
 
 
-Remplasser le token et le lien URL dans service/update.py    
-Attention, le fichier compressé avec les musiques n'est volontairement pas sur ce dépôt 
+Au lancement, on choisit la ville : Strasbourg (CTS) ou Luxembourg (Luxtram). Chaque ville a ses propres scores.  
+
+Attention, les sons ne sont volontairement pas sur ce dépôt (droits d'auteur). Il faut les ajouter avant de compiler :  
+- `include/music/strasbourg/CODE.ogg`  
+- `include/music/luxembourg/CODE_01.ogg` et `CODE_02.ogg` (une annonce par sens, une seule suffit)  
+
+`CODE` est le `StopPointRef` de la station dans `stations/<ville>.json`. Une station sans son reste jouable.  
+Les réglages de chaque ville sont dans `villes.py`.  
+
+Sources : lignes de bus AVL d'après les horaires officiels (data.public.lu), positions des arrêts © contributeurs OpenStreetMap.  
 
 
 Installation
@@ -13,7 +21,7 @@ Installation
 >apt-get install android-tools-adb  
 >python3 -m venv .  
 >source bin/activate  
->pip3 install --upgrade buildozer plyer kivy==2.3.2 oscpy kivymd==0.104.2 requests pillow mapview playsound
+>pip3 install --upgrade buildozer plyer kivy==2.3.2 kivymd==0.104.2 requests pillow mapview playsound
 
 Pour executer sur pc, il faut utiliser le python du virtuel env  
 > python3 main.py  
@@ -47,6 +55,3 @@ Brancher le téléphone en USB et activer le déboggage par USB
 
 Pour le front  
 >adb logcat --pid=$(adb shell pidof -s org.pm.pm)
-
-Pour le back  
->adb logcat --pid=$(adb shell pidof -s org.pm.pm:service_Update)

@@ -6,7 +6,7 @@ from kivy.utils import platform
 if platform in ('linux', 'linux2', 'macos', 'win'):
     from playsound import playsound
 
-import json, os, random
+import random
 
 from kivymd.uix.label import MDLabel
 from kivymd.uix.floatlayout import MDFloatLayout
@@ -14,6 +14,9 @@ from kivymd.uix.button import MDRoundFlatButton, MDIconButton
 from kivymd.uix.dropdownitem import MDDropDownItem
 from kivymd.uix.menu import MDDropdownMenu
 
+
+
+import villes
 
 
 class SoundScreen(Screen):
@@ -34,14 +37,14 @@ class SoundScreen(Screen):
     def create_page(self):
 
         self.page = MDFloatLayout(width="50")
-        titre = MDLabel(text='Guess the station !',halign='center',font_style='H4',pos_hint={"center_x": .5, "center_y": 0.9})
+        self.titre = MDLabel(text=villes.reglages()['titre'],halign='center',font_style='H4',pos_hint={"center_x": .5, "center_y": 0.9})
         self.tour = MDLabel(text='',halign='center',font_style='H5',pos_hint={"center_x": .5, "center_y": 0.8})
         self.desc = MDLabel(text="écoutez l'annonce sonore",halign='center',pos_hint={"center_x": .5, "center_y": 0.65})
 
         
         
 
-        self.page.add_widget(titre)
+        self.page.add_widget(self.titre)
         self.page.add_widget(self.tour)
         self.page.add_widget(self.desc)
         
@@ -55,7 +58,7 @@ class SoundScreen(Screen):
                     self.sound.on_stop = self.reset_sound
                     self.sound.play()
             else:
-                playsound("include/music/"+self.soundname,False)
+                playsound(self.son,False)
         else:
             instance.icon = "play"
             if platform == 'android':
@@ -68,9 +71,9 @@ class SoundScreen(Screen):
 
     def next_indice_callback(self, instance):
 
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
 
-        if os.path.exists("include/music/"+self.soundname):
+        if self.son:
             if platform == 'android':
                 self.sound.stop()
 
@@ -81,27 +84,30 @@ class SoundScreen(Screen):
 
         saisie = self.answer.current_item
         tour = self.data['tour']
-        self.data = json.loads(open('data/guess.json','r').read())
+        self.data = villes.charger()
         if saisie == "Sélectionnez une réponse":
             self.desc.text = "Veuillez sélectionner une réponse"
             return
         if saisie == self.data['selection'][tour-1]['StopName']:
-            open('data/guess.json','w').write(json.dumps(self.data))
-            if os.path.exists("include/music/"+self.soundname):
+            villes.sauver(self.data)
+            if self.son:
                 if platform == 'android':
                     self.sound.stop()
             self.manager.current = "revelation"
         else:
             self.data['score_maxi_round'] = self.data['score_maxi_round'] - 5
-            open('data/guess.json','w').write(json.dumps(self.data))
+            villes.sauver(self.data)
             self.desc.text = "Mauvaise réponse !\nRetente ta chance ou débloque un indice"
 
             if(self.data['score_maxi_round'] <= 0):
-                open('data/guess.json','w').write(json.dumps(self.data))
-                if os.path.exists("include/music/"+self.soundname):
+                villes.sauver(self.data)
+                if self.son:
                     if platform == 'android':
                         self.sound.stop()
                 self.manager.current = "revelation"
+
+    def on_pre_enter(self):
+        self.titre.text = villes.reglages()['titre']
 
     def on_enter(self):
 
@@ -110,12 +116,12 @@ class SoundScreen(Screen):
         Screen.add_widget(self,self.page)
 
 
-        self.data = json.loads(open('data/guess.json','r').read())
-        self.stops = json.loads(open('data/cts_stops.json','r').read())
+        self.data = villes.charger()
+        self.stops = villes.stations()
 
         tour = self.data['tour']
         station = self.data['selection'][tour-1]
-        self.soundname = station['StopPointRef']+".ogg"
+        self.son = villes.choisir_son(station)
 
 
         self.tour.text = "Tour "+str(tour)+"/5"
@@ -129,12 +135,12 @@ class SoundScreen(Screen):
                 lst_tmp.append(tmp)
         lst_tmp = sorted(lst_tmp, key = lambda x: x['StopName'])
         self.data['propositions'] = lst_tmp
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
         print(self.data['propositions'])
 
-        if os.path.exists("include/music/"+self.soundname):
+        if self.son:
             if platform == 'android':
-                self.sound = SoundLoader.load("include/music/"+self.soundname)
+                self.sound = SoundLoader.load(self.son)
 
             self.icon = MDIconButton(icon='play',user_font_size="72sp",pos_hint={"center_x": .5, "center_y": 0.5})        
             self.icon.bind(on_release = self.play_sound)   
@@ -163,7 +169,9 @@ class SoundScreen(Screen):
             print('no audio')
             self.icon = MDIconButton(icon='volume-off',user_font_size="96sp",pos_hint={"center_x": .5, "center_y": 0.4})
             indice = MDRoundFlatButton(text='Indice',pos_hint={"center_x": .5, "center_y": 0.2}) 
-            self.desc.text = "Aucune annonce sonore pour cette station.\nUtilisez l'indice gratuitement.\nScore x2"
+            self.desc.text = "Aucune annonce sonore pour cette station.\nUtilisez l'indice gratuitement."
+            if villes.reglages()['bonus_sans_son']:
+                self.desc.text = self.desc.text + "\nScore x2"
             self.data['indice_round'] = 1
 
 

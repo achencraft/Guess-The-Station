@@ -1,12 +1,13 @@
 from kivy.uix.screenmanager import Screen
 
 
-import json
-
 from kivymd.uix.label import MDLabel
 from kivymd.uix.floatlayout import MDFloatLayout
 from kivymd.uix.button import MDRoundFlatButton 
 
+
+
+import villes
 
 
 class EndScreen(Screen):
@@ -24,7 +25,7 @@ class EndScreen(Screen):
     def create_page(self):
 
         self.page = MDFloatLayout(width="50")
-        titre = MDLabel(text='Guess the station !',halign='center',font_style='H3',pos_hint={"center_x": .5, "center_y": 0.9})
+        self.titre = MDLabel(text=villes.reglages()['titre'],halign='center',font_style='H3',pos_hint={"center_x": .5, "center_y": 0.9})
         desc = MDLabel(text="Récapitulatif",halign='center',pos_hint={"center_x": .5, "center_y": 0.70},font_style='H3')
 
         self.point = MDLabel(text="",halign='center',pos_hint={"center_x": .5, "center_y": 0.55},font_style='H5')
@@ -36,7 +37,7 @@ class EndScreen(Screen):
 
 
       
-        self.page.add_widget(titre)
+        self.page.add_widget(self.titre)
         self.page.add_widget(desc)
         self.page.add_widget(self.point)
         self.page.add_widget(self.recap)
@@ -45,13 +46,16 @@ class EndScreen(Screen):
     def home_callback(self,instance):
         self.data['score_maxi_round'] = 100
         self.data['tour'] = self.data['tour'] + 1
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
         
         self.manager.current = "home"  
 
+    def on_pre_enter(self):
+        self.titre.text = villes.reglages()['titre']
+
     def on_enter(self):
 
-        self.data = json.loads(open('data/guess.json','r').read())
+        self.data = villes.charger()
 
         self.data['lastscore'] = self.data['score_game']
 
@@ -73,5 +77,5 @@ class EndScreen(Screen):
         
         
 
-        open('data/guess.json','w').write(json.dumps(self.data))
+        villes.sauver(self.data)
 
