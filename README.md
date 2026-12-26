@@ -10,7 +10,10 @@ Attention, les sons ne sont volontairement pas sur ce dépôt (droits d'auteur).
 - `include/music/luxembourg/CODE_01.ogg` et `CODE_02.ogg` (une annonce par sens, une seule suffit)  
 
 `CODE` est le `StopPointRef` de la station dans `stations/<ville>.json`. Une station sans son reste jouable.  
-Les réglages de chaque ville sont dans `villes.py`.  
+
+Ajouter une ville : une entrée dans `villes.py`, sa liste dans `stations/<ville>.json` et ses sons dans `include/music/<ville>/`.  
+
+Les listes de stations se modifient à la main.  
 
 Sources : lignes de bus AVL d'après les horaires officiels (data.public.lu), positions des arrêts © contributeurs OpenStreetMap.  
 
@@ -32,6 +35,8 @@ Pour compiller l'apk et l'installer sur le téléphone
 
 Pour juste compiler l'apk dans bin  
 >buildozer android debug
+
+Si buildozer échoue en cherchant une version « rc » des build-tools, installer la 36.0.0 avec sdkmanager et mettre `android.skip_update = True` dans `buildozer.spec`.  
 
 
 >deactivate

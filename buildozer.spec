@@ -22,7 +22,7 @@ source.include_exts = py,png,jpg,kv,atlas,csv,gif,ogg,json
 #source.exclude_exts = spec
 
 # (list) List of directory to exclude (let empty to not exclude anything)
-source.exclude_dirs = bin, data, outils, Luxtram_audio, sons_originaux
+source.exclude_dirs = bin, data, Luxtram_audio, sons_originaux
 
 # (list) List of exclusions using pattern matching
 #source.exclude_patterns = license,images/*/*.jpg
