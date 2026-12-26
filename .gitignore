@@ -8,3 +8,6 @@ pages/__pycache__
 pyvenv.cfg
 data
 cache/*.png
+cts-musiques.zip
+cts_stops.json
+Luxtram_audio/

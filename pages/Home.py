@@ -1,3 +1,4 @@
+from kivy.clock import mainthread
 from kivy.uix.screenmanager import Screen
 from kivy.utils import platform
 if platform == 'android':
@@ -131,10 +132,12 @@ class HomeScreen(Screen):
         score.add_widget(self.lastscore_label)
         self.home.add_widget(score)
 
+    @mainthread
     def afficher_home(self):
         Screen.clear_widgets(self)
         Screen.add_widget(self,self.home)
 
+    @mainthread
     def afficher_error(self):
         Screen.clear_widgets(self)
         Screen.add_widget(self,self.error)
@@ -143,6 +146,7 @@ class HomeScreen(Screen):
         Screen.clear_widgets(self)
         Screen.add_widget(self,self.loading)
 
+    @mainthread
     def afficher_load_step(self, message):
         msg = message.decode('utf8')
         self.step.text = message.decode('utf8')

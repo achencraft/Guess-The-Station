@@ -9,11 +9,11 @@ Attention, le fichier compressé avec les musiques n'est volontairement pas sur 
 
 Installation
 
->apt install python3.8-venv libssl-dev  
+>apt install python3-venv python3-dev libssl-dev libffi-dev build-essential git zip unzip openjdk-17-jdk autoconf automake libtool pkg-config cmake gettext  
 >apt-get install android-tools-adb  
 >python3 -m venv .  
 >source bin/activate  
->pip3 install --upgrade buildozer plyer cython kivy oscpy kivymd requests pillow mapview playsound
+>pip3 install --upgrade buildozer plyer kivy==2.3.2 oscpy kivymd==0.104.2 requests pillow mapview playsound
 
 Pour executer sur pc, il faut utiliser le python du virtuel env  
 > python3 main.py  
@@ -29,6 +29,12 @@ Pour juste compiler l'apk dans bin
 >deactivate
 
 
+
+------------------------------------
+
+Compatibilité Android  
+L'apk est en 64 bits uniquement (arm64-v8a), cible Android 16 (API 36) et demande Android 7 (API 24) au minimum.  
+Ne pas mettre à jour kivymd au-delà de 0.104.2 sans adapter les pages : les versions suivantes ne sont pas compatibles.
 
 ------------------------------------
 

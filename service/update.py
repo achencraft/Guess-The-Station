@@ -5,6 +5,8 @@ class UpdateService():
 
     Client = OSCClient('localhost', 3000)
     TOKEN = '<TOKEN API CTS>'
+    # Nominatim refuse (403) le User-Agent par défaut de requests
+    USER_AGENT = 'GuessTheStation/0.2'
     
     def run(self):
 
@@ -112,7 +114,7 @@ class UpdateService():
                         if l["LineRef"] not in res[index]["Lines"]:
                             res[index]["Lines"].append(l["LineRef"])
         for r in res:
-            response = requests.get(f"https://nominatim.openstreetmap.org/reverse?format=json&lat={r['Latitude']}&lon={r['Longitude']}")
+            response = requests.get(f"https://nominatim.openstreetmap.org/reverse?format=json&lat={r['Latitude']}&lon={r['Longitude']}", headers={'User-Agent': self.USER_AGENT})
             if response.status_code == requests.codes.ok:
                 jsn = response.json()
                 if "city" in jsn["address"]:

@@ -13,7 +13,7 @@ package.domain = org.pm
 source.dir = .
 
 # (list) Source files to include (let empty to include all the files)
-source.include_exts = py,png,jpg,kv,atlas,csv,gif
+source.include_exts = py,png,jpg,kv,atlas,csv,gif,ogg,json
 
 # (list) List of inclusions using pattern matching
 #source.include_patterns = assets/*,images/*.png
@@ -25,10 +25,10 @@ source.include_exts = py,png,jpg,kv,atlas,csv,gif
 #source.exclude_dirs = tests, bin
 
 # (list) List of exclusions using pattern matching
-#source.exclude_patterns = license,images/*/*.jpg
+source.exclude_patterns = data/guess.json
 
 # (str) Application versioning (method 1)
-version = 0.1
+version = 0.2
 
 # (str) Application versioning (method 2)
 # version.regex = __version__ = ['"](.*)['"]
@@ -36,7 +36,8 @@ version = 0.1
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
-requirements = python3,kivy,kivymd,plyer,pillow,android,oscpy,pyjnius,requests,urllib3,chardet,certifi,idna,pymongo,cython,mapview
+# kivymd must stay on 0.104.2: newer versions removed widgets or properties used by this app
+requirements = python3,kivy,kivymd==0.104.2,plyer==2.1.0,pillow,android,oscpy==0.6.0,pyjnius,requests,urllib3,chardet,certifi,idna,filetype,kivy-garden.mapview==1.0.6
 
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes
@@ -58,7 +59,8 @@ orientation = portrait
 
 # (list) List of service to declare
 #services = NAME:ENTRYPOINT_TO_PY,NAME2:ENTRYPOINT2_TO_PY
-services = Update:service/update.py:foreground
+# Since Android 14, a foreground service must declare its type
+services = Update:service/update.py:foreground:foregroundServiceType=dataSync
 
 #
 # OSX Specific
@@ -88,13 +90,13 @@ fullscreen = 0
 #android.presplash_color = #FFFFFF
 
 # (list) Permissions
-android.permissions = INTERNET
+android.permissions = INTERNET,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC
 
 # (int) Target Android API, should be as high as possible.
-#android.api = 27
+android.api = 36
 
 # (int) Minimum API your APK will support.
-#android.minapi = 21
+android.minapi = 24
 
 # (int) Android SDK version to use
 #android.sdk = 20
@@ -221,8 +223,9 @@ android.permissions = INTERNET
 # (bool) Copy library instead of making a libpymodules.so
 #android.copy_libs = 1
 
-# (str) The Android arch to build for, choices: armeabi-v7a, arm64-v8a, x86, x86_64
-android.arch = armeabi-v7a
+# (list) The Android archs to build for, choices: armeabi-v7a, arm64-v8a, x86, x86_64
+# arm64-v8a only: recent phones. Add armeabi-v7a to support old 32-bit phones
+android.archs = arm64-v8a
 
 # (int) overrides automatic versionCode computation (used in build.gradle)
 # this is not the same as app version and should only be edited if you know what you're doing
